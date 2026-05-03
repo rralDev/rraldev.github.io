@@ -1,170 +1,171 @@
 <!DOCTYPE html>
 <html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LaTeXiS Tools | Manual de Usuario</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+    <style>
+      .manual-nav {
+        background: var(--glass-bg);
+        backdrop-filter: blur(10px);
+        border: 1px solid var(--glass-border);
+        border-radius: 16px;
+        padding: 1.5rem;
+        position: sticky;
+        top: 6rem;
+        height: fit-content;
+      }
+      .manual-nav h4 { margin-bottom: 1rem; color: var(--primary-color); }
+      .manual-nav a {
+        display: block;
+        color: var(--text-muted);
+        text-decoration: none;
+        margin-bottom: 0.8rem;
+        font-size: 0.9rem;
+        transition: color 0.3s ease;
+      }
+      .manual-nav a:hover { color: var(--primary-color); }
 
-<head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LaTeXiS Tools | Documentación</title>
-  <link rel="stylesheet" href="./style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
-  <style>
-    .back-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      color: var(--primary-color);
-      text-decoration: none;
-      font-weight: 600;
-      margin-bottom: 2rem;
-      transition: transform 0.3s ease;
-    }
+      .content-grid {
+        display: grid;
+        grid-template-columns: 250px 1fr;
+        gap: 3rem;
+        margin-top: 4rem;
+      }
 
-    .back-btn:hover {
-      transform: translateX(-5px);
-    }
+      .manual-section {
+        margin-bottom: 5rem;
+        scroll-margin-top: 8rem;
+      }
+      .manual-section h2 {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+        border-left: 4px solid var(--primary-color);
+        padding-left: 1.5rem;
+      }
+      .manual-section p {
+        line-height: 1.8;
+        color: var(--text-muted);
+        margin-bottom: 1.5rem;
+      }
+      
+      .feature-box {
+        background: var(--surface-color);
+        border: 1px solid var(--surface-border);
+        padding: 2rem;
+        border-radius: 16px;
+        margin-bottom: 1.5rem;
+      }
+      .feature-box h3 {
+        color: var(--text-main);
+        margin-bottom: 1rem;
+        font-size: 1.2rem;
+      }
 
-    .feature-section {
-      margin-bottom: 4rem;
-    }
+      .req-box {
+        background: hsla(210, 100%, 50%, 0.05);
+        border: 1px dashed var(--primary-color);
+        padding: 2rem;
+        border-radius: 16px;
+      }
 
-    .feature-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 2rem;
-      margin-top: 2rem;
-    }
+      @media (max-width: 900px) {
+        .content-grid { grid-template-columns: 1fr; }
+        .manual-nav { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg-glow"></div>
+    
+    <nav>
+      <a href="index.html" class="logo-link"><div class="logo">LUIS ROBLES</div></a>
+      <div class="nav-links">
+        <a href="index.html" data-i18n="nav_home">Inicio</a>
+      </div>
+      <div class="controls">
+        <button id="lang-toggle" class="toggle-btn lang-btn">EN</button>
+        <button id="theme-toggle" class="toggle-btn">
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+    </nav>
 
-    .install-card {
-      background: linear-gradient(135deg, var(--surface-color), var(--bg-glow));
-      border: 1px solid var(--primary-color);
-      padding: 3rem;
-      border-radius: 24px;
-      text-align: center;
-      margin-top: 4rem;
-    }
+    <main class="container" style="padding-top: 8rem;">
+      <a href="index.html" class="back-btn" data-i18n="back_home" style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--primary-color); text-decoration: none; font-weight: 600; margin-bottom: 2rem; transition: transform 0.3s ease;">← Volver al inicio</a>
+      
+      <header class="hero fade-in" style="text-align: left; margin-bottom: 2rem;">
+        <h1 style="font-size: clamp(2.5rem, 8vw, 4.5rem);">LaTeXiS <span class="gradient-text">Tools</span></h1>
+        <p class="subtitle" style="margin-left: 0; text-align: left; max-width: 100%;" data-i18n="latexis_hero_subtitle"></p>
+      </header>
 
-    .install-card h2 {
-      margin-bottom: 1rem;
-    }
+      <div class="content-grid">
+        <aside class="manual-nav fade-in" style="animation-delay: 0.2s;">
+          <h4 data-i18n="latexis_section_features">Contenidos</h4>
+          <a href="#cv-constructor">1. CV Constructor</a>
+          <a href="#academic">2. Producción Académica</a>
+          <a href="#mgmt">3. Gestión & Métricas</a>
+          <a href="#symbols">4. Símbolos & Figuras</a>
+          <a href="#requirements">5. Requerimientos</a>
+        </aside>
 
-    .install-card p {
-      color: var(--text-muted);
-      margin-bottom: 2rem;
-    }
-  </style>
-</head>
+        <div class="manual-content fade-in" style="animation-delay: 0.1s;">
+          <p data-i18n="latexis_manual_intro" style="font-size: 1.1rem; border-bottom: 1px solid var(--glass-border); padding-bottom: 2rem; margin-bottom: 3rem;"></p>
 
-<body>
-  <div class="bg-glow"></div>
+          <section id="cv-constructor" class="manual-section">
+            <h2 data-i18n="latexis_section_cv">1. CV Constructor Pro</h2>
+            <p data-i18n="latexis_cv_extended"></p>
+            <div class="feature-box"><p data-i18n="latexis_cv_modern_full"></p></div>
+            <div class="feature-box"><p data-i18n="latexis_cv_harvard_full"></p></div>
+            <div class="feature-box"><p data-i18n="latexis_cv_word_full"></p></div>
+            <div class="feature-box"><p data-i18n="latexis_cv_md_full"></p></div>
+            <p data-i18n="latexis_cv_extras"></p>
+          </section>
 
-  <nav>
-    <a href="index.html" class="logo-link">
-      <div class="logo">LUIS ROBLES</div>
-    </a>
-    <div class="nav-links">
-      <a href="index.html" data-i18n="nav_home">Inicio</a>
-    </div>
-    <div class="controls">
-      <button id="lang-toggle" class="toggle-btn lang-btn">EN</button>
-      <button id="theme-toggle" class="toggle-btn">
-        <span id="theme-icon">🌙</span>
-      </button>
-    </div>
-  </nav>
+          <section id="academic" class="manual-section">
+            <h2 data-i18n="latexis_section_academic">2. Producción Académica</h2>
+            <div class="feature-box"><p data-i18n="latexis_academic_tables_full"></p></div>
+            <div class="feature-box"><p data-i18n="latexis_academic_bib_full"></p></div>
+            <div class="feature-box"><p data-i18n="latexis_academic_draft_full"></p></div>
+          </section>
 
-  <main class="container" style="padding-top: 8rem;">
-    <a href="index.html" class="back-btn" data-i18n="back_home">← Volver al inicio</a>
+          <section id="mgmt" class="manual-section">
+            <h2 data-i18n="latexis_section_mgmt">3. Gestión de Proyectos</h2>
+            <div class="feature-box"><p data-i18n="latexis_mgmt_scaffolding_full"></p></div>
+            <div class="feature-box"><p data-i18n="latexis_mgmt_todo_full"></p></div>
+            <div class="feature-box"><p data-i18n="latexis_mgmt_metrics_full"></p></div>
+          </section>
 
-    <header class="hero fade-in" style="text-align: left; margin-bottom: 5rem;">
-      <h1 style="font-size: 4rem;">LaTeXiS <span class="gradient-text">Tools</span></h1>
-      <p class="subtitle" style="margin-left: 0; text-align: left;" data-i18n="latexis_hero_subtitle"></p>
-    </header>
+          <section id="symbols" class="manual-section">
+            <h2 data-i18n="latexis_section_symbols">4. Símbolos & Figuras</h2>
+            <div class="feature-box"><p data-i18n="latexis_symbols_full"></p></div>
+          </section>
 
-    <!-- CV Constructor Section -->
-    <section class="feature-section fade-in">
-      <h2 class="section-title" data-i18n="latexis_section_cv">CV Constructor Pro</h2>
-      <p data-i18n="latexis_cv_desc" style="color: var(--text-muted); margin-bottom: 2rem;"></p>
-      <div class="feature-grid">
-        <div class="card">
-          <h3>🎭 Modern</h3>
-          <p data-i18n="latexis_cv_modern"></p>
-        </div>
-        <div class="card">
-          <h3>🏛️ Harvard</h3>
-          <p data-i18n="latexis_cv_harvard"></p>
-        </div>
-        <div class="card">
-          <h3>📄 Word/MD</h3>
-          <p data-i18n="latexis_cv_word"></p>
+          <section id="requirements" class="manual-section">
+            <h2 data-i18n="latexis_section_req">5. Requerimientos</h2>
+            <div class="req-box">
+              <p data-i18n="latexis_req_list" style="margin-bottom: 0; font-family: monospace; font-size: 0.9rem; color: var(--text-main);"></p>
+            </div>
+          </section>
+
+          <div class="install-card fade-in" style="margin-top: 5rem; border: 2px solid var(--primary-color); background: hsla(220, 100%, 50%, 0.05);">
+            <h2 data-i18n="latexis_install_title">Get LaTeXiS Tools</h2>
+            <p data-i18n="latexis_install_step"></p>
+            <a href="https://marketplace.visualstudio.com/items?itemName=LuisRobles.latexis" target="_blank" class="btn-primary">VS Code Marketplace</a>
+          </div>
         </div>
       </div>
-    </section>
+    </main>
 
-    <!-- Academic Production Section -->
-    <section class="feature-section fade-in">
-      <h2 class="section-title" data-i18n="latexis_section_academic">Producción Académica</h2>
-      <div class="feature-grid">
-        <div class="card">
-          <h3>📊 Tablas</h3>
-          <p data-i18n="latexis_academic_tables"></p>
-        </div>
-        <div class="card">
-          <h3>📚 Bibliografía</h3>
-          <p data-i18n="latexis_academic_bib"></p>
-        </div>
-        <div class="card">
-          <h3>⚡ Draft Mode</h3>
-          <p data-i18n="latexis_academic_draft"></p>
-        </div>
-      </div>
-    </section>
+    <footer class="container" style="padding: 4rem 0; text-align: center; border-top: 1px solid var(--glass-border); margin-top: 4rem;">
+      <p style="color: var(--text-muted); font-size: 0.9rem;">&copy; 2026 Luis Alberto Robles Romero. Manual de Referencia LaTeXiS Tools.</p>
+    </footer>
 
-    <!-- Project Management Section -->
-    <section class="feature-section fade-in">
-      <h2 class="section-title" data-i18n="latexis_section_mgmt">Gestión de Proyectos</h2>
-      <div class="feature-grid">
-        <div class="card">
-          <h3>🗂️ Scaffolding</h3>
-          <p data-i18n="latexis_mgmt_scaffolding"></p>
-        </div>
-        <div class="card">
-          <h3>📍 TODOs</h3>
-          <p data-i18n="latexis_mgmt_todo"></p>
-        </div>
-        <div class="card">
-          <h3>📈 Métricas</h3>
-          <p data-i18n="latexis_mgmt_metrics"></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Symbols Section -->
-    <section class="feature-section fade-in">
-      <h2 class="section-title" data-i18n="latexis_section_symbols">Símbolos & Ecuaciones</h2>
-      <div class="card" style="width: 100%;">
-        <p data-i18n="latexis_symbols_desc"></p>
-      </div>
-    </section>
-
-    <!-- Install Section -->
-    <div class="install-card fade-in">
-      <h2 data-i18n="latexis_install_title">Guía de Instalación</h2>
-      <p data-i18n="latexis_install_step"></p>
-      <a href="https://marketplace.visualstudio.com/items?itemName=LuisRobles.latexis" target="_blank"
-        class="btn-primary">VS Code Marketplace</a>
-    </div>
-  </main>
-
-  <footer class="container"
-    style="padding: 4rem 0; text-align: center; border-top: 1px solid var(--glass-border); margin-top: 4rem;">
-    <p style="color: var(--text-muted); font-size: 0.9rem;">&copy; 2026 Luis Alberto Robles Romero. LaTeXiS Tools
-      Documentation.</p>
-  </footer>
-
-  <script type="module" src="/main.js"></script>
-</body>
-
+    <script type="module" src="/main.js"></script>
+  </body>
 </html>

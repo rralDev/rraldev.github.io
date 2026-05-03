@@ -23,26 +23,38 @@ export const translations = {
     portfolio_desc: "Este portal profesional, diseñado para destacar mi trabajo en teledetección, programación y soluciones de ingeniería de datos.",
     upcoming_title: "Próximamente...",
     upcoming_desc: "Nuevas herramientas de análisis espacial y automatización de reportes científicos.",
-    // LaTeXiS Page
+    
+    // LaTeXiS Manual Page
     back_home: "← Volver al inicio",
-    latexis_hero_subtitle: "Asistente inteligente de LaTeX para investigadores y tesistas.",
-    latexis_section_cv: "CV Constructor Pro",
-    latexis_cv_desc: "Un motor de renderizado basado en datos que genera CVs corporativos y académicos desde Excel/JSON.",
-    latexis_cv_modern: "Modern (Mona Lisa): Alto impacto visual con barras laterales y QR vCards.",
-    latexis_cv_harvard: "Harvard (Elite ATS): Sobriedad académica optimizada para procesos de selección rigurosos.",
-    latexis_cv_word: "Word/Markdown: Exportación nativa para portales de RRHH y perfiles técnicos.",
-    latexis_section_academic: "Producción Académica Avanzada",
-    latexis_academic_tables: "Generación Maestra de Tablas: Importa desde Excel o portapapeles conservando el formato profesional de 'booktabs'.",
-    latexis_academic_bib: "Bibliografía sin fricción: Inserción automática mediante DOI (Crossref/OpenAlex) y búsqueda de papers por título.",
-    latexis_academic_draft: "Draft Mode: Compilación selectiva de capítulos para flujos de trabajo ultra rápidos en tesis extensas.",
-    latexis_section_mgmt: "Gestión Integrada de Proyectos",
-    latexis_mgmt_scaffolding: "Estructura Estandarizada: Genera automáticamente carpetas y configuraciones para tesis, artículos o reportes.",
-    latexis_mgmt_todo: "Tracking de TODOs: Vista de árbol interactiva de todos tus comentarios y generación de reportes en Markdown.",
-    latexis_mgmt_metrics: "Métricas Inteligentes: Conteo real de palabras y oraciones ignorando comandos de LaTeX y matemáticas.",
-    latexis_section_symbols: "Símbolos & Ecuaciones",
-    latexis_symbols_desc: "Búsqueda bilingüe de más de 100 símbolos con 'Smart Math Mode' que detecta el entorno del cursor.",
-    latexis_install_title: "Guía de Instalación",
-    latexis_install_step: "Disponible en el VS Code Marketplace. Busca 'LaTeXiS Tools' e instálala en un clic."
+    latexis_hero_subtitle: "La solución inteligente para investigadores y académicos en Visual Studio Code.",
+    latexis_manual_intro: "LaTeXiS es un ecosistema diseñado para tesistas e investigadores que buscan concentrarse en el conocimiento y no en la configuración de entornos LaTeX. Es un conjunto de herramientas orientado a flujos reales de investigación: tesis extensas, proyectos multi-archivo y redacción científica iterativa.",
+    
+    latexis_section_cv: "1. CV Constructor Pro (Motor Universal)",
+    latexis_cv_extended: "Olvídate de las plantillas frágiles. LaTeXiS introduce un motor de renderizado basado en datos (Excel/JSON) para generar CVs de grado corporativo en cuatro formatos distintos.",
+    latexis_cv_modern_full: "<strong>Modern (Mona Lisa) [LaTeX/PDF]:</strong> Alto impacto visual con barras laterales, iconos y vCards QR automatizadas. Ideal para industria y diseño. Soporta CV documentado (unión de certificados).",
+    latexis_cv_harvard_full: "<strong>Harvard (Elite ATS) [LaTeX/PDF]:</strong> Sobriedad académica clásica. Optimizado para procesos de selección rigurosos y posiciones universitarias.",
+    latexis_cv_word_full: "<strong>Word (Corporate) [DOCX]:</strong> Exportación nativa a Microsoft Word con jerarquía profesional y diseño optimizado para sistemas de reclutamiento (ATS).",
+    latexis_cv_md_full: "<strong>Markdown (Technical) [MD]:</strong> Salida estructurada de texto puro. Ideal para perfiles de GitHub y revisiones técnicas rápidas.",
+    latexis_cv_extras: "Incluye soporte para bibliografía científica (APA moderno), integración de DOI (badges clicables), gestión de evidencias (anexo automático de certificados) y modo 'Keynote Speaker' con iconografía especializada.",
+
+    latexis_section_academic: "2. Producción Académica Avanzada",
+    latexis_academic_tables_full: "<strong>Gestión de Tablas y Listas:</strong> Convierte texto plano o contenido del portapapeles (Excel/Sheets) en tablas profesionales 'booktabs' de forma instantánea. Importa archivos .xlsx preservando negritas y alineación.",
+    latexis_academic_bib_full: "<strong>Bibliografía sin Fricción:</strong> Inserta un DOI y LaTeXiS obtendrá los metadatos (Crossref/OpenAlex), actualizará tu .bib e insertará la cita automáticamente. También permite buscar papers por palabras clave del título.",
+    latexis_academic_draft_full: "<strong>Draft Mode:</strong> Acelera el feedback en tesis de 200+ páginas compilando únicamente el capítulo en el que estás trabajando mediante comandos inteligentes de inclusión.",
+
+    latexis_section_mgmt: "3. Gestión de Proyectos y Métricas",
+    latexis_mgmt_scaffolding_full: "<strong>Scaffolding de Proyectos:</strong> Genera estructuras estandarizadas para Tesis, Artículos o Reportes con carpetas para figuras, capítulos y bibliografía, configurando automáticamente el preámbulo (config.tex).",
+    latexis_mgmt_todo_full: "<strong>Tracking Interactivo:</strong> Navega por todos tus comentarios % TODO: a través de una vista de árbol en la barra lateral y genera reportes en Markdown para compartir con supervisores.",
+    latexis_mgmt_metrics_full: "<strong>Métricas de Escritura:</strong> Conteo real de palabras y oraciones mediante detección basada en entropía que ignora comandos LaTeX y matemáticas, sin confundirse con abreviaturas (Dr., etc.).",
+
+    latexis_section_symbols: "4. Símbolos, Ecuaciones y Figuras",
+    latexis_symbols_full: "Buscador bilingüe de más de 100 símbolos con 'Smart Math Mode' (envuelve en $ $ solo si es necesario). Manejo inteligente de figuras: arrastra imágenes y deja que LaTeXiS gestione los archivos y el código boilerplate.",
+
+    latexis_section_req: "5. Requerimientos del Sistema",
+    latexis_req_list: "VS Code (Última versión) • Distribución LaTeX (TeX Live / MacTeX) • Biber (Recomendado para bibliografías) • pngpaste/xclip (Para pegar imágenes desde el portapapeles).",
+    
+    latexis_install_title: "Obtén LaTeXiS Tools",
+    latexis_install_step: "Busca 'LaTeXiS Tools' en el Marketplace de Visual Studio Code o haz clic en el botón de abajo para instalarla en un segundo."
   },
   en: {
     nav_home: "Home",
@@ -63,30 +75,42 @@ export const translations = {
     org_usaid: "Development of interactive R/Shiny platforms for fire monitoring and early deforestation alerts, employing Maximum Entropy (MaxEnt) models and automatic processing.",
     org_unmsm: "University teaching in Computational Physics and Linux. Leadership of technical teams for implementing open-source software solutions and automating experiments with PASCO sensors.",
     org_imarpe: "Implementation of IDL algorithms for Feng Yun-3C image processing at the TeraScan station. Migration and administration of critical systems under RedHat Linux architectures.",
-    dev_title: "Development & Tools",
+    dev_title: "Projects & Tools",
     latexis_desc: "Advanced VS Code extension focused on automating academic and scientific workflows with high-precision rendering.",
     portfolio_desc: "This professional portal, designed to highlight my work in remote sensing, programming, and data engineering solutions.",
     upcoming_title: "Coming Soon...",
     upcoming_desc: "New spatial analysis tools and scientific report automation.",
-    // LaTeXiS Page
+
+    // LaTeXiS Manual Page
     back_home: "← Back to Home",
-    latexis_hero_subtitle: "The intelligent LaTeX assistant for researchers and students.",
-    latexis_section_cv: "CV Constructor Pro",
-    latexis_cv_desc: "A data-driven rendering engine that generates corporate and academic CVs from Excel/JSON.",
-    latexis_cv_modern: "Modern (Mona Lisa): High visual impact with sidebars and QR vCards.",
-    latexis_cv_harvard: "Harvard (Elite ATS): Academic sobriety optimized for rigorous selection processes.",
-    latexis_cv_word: "Word/Markdown: Native export for HR portals and technical profiles.",
-    latexis_section_academic: "Advanced Academic Production",
-    latexis_academic_tables: "Masterful Table Generation: Import from Excel or clipboard preserving professional 'booktabs' formatting.",
-    latexis_academic_bib: "Bibliography without Friction: Automatic insertion via DOI (Crossref/OpenAlex) and title-based paper search.",
-    latexis_academic_draft: "Draft Mode: Selective chapter compilation for ultra-fast workflows in extensive theses.",
-    latexis_section_mgmt: "Integrated Project Management",
-    latexis_mgmt_scaffolding: "Standardized Scaffolding: Automatically generates folders and configs for theses, articles, or reports.",
-    latexis_mgmt_todo: "TODO Tracking: Interactive tree view of all comments and Markdown report generation.",
-    latexis_mgmt_metrics: "Smart Metrics: Real-time word and sentence counts ignoring LaTeX commands and math.",
-    latexis_section_symbols: "Symbols & Equations",
-    latexis_symbols_desc: "Bilingual search for 100+ symbols with 'Smart Math Mode' that detects cursor environment.",
-    latexis_install_title: "Installation Guide",
-    latexis_install_step: "Available on the VS Code Marketplace. Search for 'LaTeXiS Tools' and install in one click."
+    latexis_hero_subtitle: "The intelligent LaTeX assistant for researchers and students in Visual Studio Code.",
+    latexis_manual_intro: "LaTeXiS is an ecosystem designed for thesis writers and researchers who want to focus on their knowledge, not on fixing broken LaTeX environments. It is a productivity-oriented academic toolkit designed to support real research workflows: long theses, multi-file projects, and iterative scientific writing.",
+    
+    latexis_section_cv: "1. CV Constructor Pro (Universal Engine)",
+    latexis_cv_extended: "Forget about fragile templates. LaTeXiS introduces a data-driven rendering engine (Excel/JSON) to generate corporate-grade CVs in four distinct formats.",
+    latexis_cv_modern_full: "<strong>Modern (Mona Lisa) [LaTeX/PDF]:</strong> High visual impact with sidebars, icons, and automated QR vCards. Best for industry and design. Supports documented CVs (merging certificates).",
+    latexis_cv_harvard_full: "<strong>Harvard (Elite ATS) [LaTeX/PDF]:</strong> Classic academic sobriety. Optimized for rigorous screening and university positions.",
+    latexis_cv_word_full: "<strong>Word (Corporate) [DOCX]:</strong> Native Microsoft Word export with professional hierarchy and ATS-optimized layout.",
+    latexis_cv_md_full: "<strong>Markdown (Technical) [MD]:</strong> Pure-text structured output. Ideal for GitHub profiles and fast technical reviews.",
+    latexis_cv_extras: "Includes scientific bibliography support (APA modern), DOI integration (clickable badges), evidence management (automated certificate attachment), and 'Keynote Speaker' mode with specialized iconography.",
+
+    latexis_section_academic: "2. Advanced Academic Production",
+    latexis_academic_tables_full: "<strong>Table & List Management:</strong> Convert plain text or clipboard content (Excel/Sheets) into professional 'booktabs' tables instantly. Import .xlsx files preserving bold text and alignment.",
+    latexis_academic_bib_full: "<strong>Bibliography without Friction:</strong> Paste a DOI and LaTeXiS will fetch metadata (Crossref/OpenAlex), update your .bib, and insert the citation automatically. Search for papers by title keywords.",
+    latexis_academic_draft_full: "<strong>Draft Mode:</strong> Speed up feedback in 200+ page theses by compiling only the chapter you are currently writing using smart inclusion commands.",
+
+    latexis_section_mgmt: "3. Project Management & Metrics",
+    latexis_mgmt_scaffolding_full: "<strong>Project Scaffolding:</strong> Automatically generates standardized structures for Theses, Articles, or Reports with folders for figures, chapters, and configs (config.tex).",
+    latexis_mgmt_todo_full: "<strong>Interactive Tracking:</strong> Navigate all % TODO: comments via a sidebar tree view and generate Markdown reports to share with supervisors.",
+    latexis_mgmt_metrics_full: "<strong>Writing Metrics:</strong> Real-time word and sentence counts via entropy-based detection that ignores LaTeX commands and math, avoiding confusion with abbreviations (Dr., etc.).",
+
+    latexis_section_symbols: "4. Symbols, Equations & Figures",
+    latexis_symbols_full: "Bilingual search for 100+ symbols with 'Smart Math Mode' (wraps in $ $ only if needed). Intelligent figure management: drag-and-drop images and let LaTeXiS handle file management and boilerplate code.",
+
+    latexis_section_req: "5. System Requirements",
+    latexis_req_list: "VS Code (Latest) • LaTeX Distribution (TeX Live / MacTeX) • Biber (Recommended for bibliographies) • pngpaste/xclip (For clipboard image pasting).",
+    
+    latexis_install_title: "Get LaTeXiS Tools",
+    latexis_install_step: "Search for 'LaTeXiS Tools' in the VS Code Marketplace or click the button below to install it in seconds."
   }
 };
